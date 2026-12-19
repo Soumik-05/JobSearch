@@ -2,3 +2,13 @@
 
 Roles already shown in a daily shortlist. One per line: date | type | company | role | link
 
+2026-12-17 | A | Seekho | AI Intern - 6 Months Onsite Internship | https://apply.workable.com/seekho/j/7B13E288CD/
+2026-12-17 | A | Motorola Solutions | GenAI & Machine Learning Intern | https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256
+2026-12-17 | A | PATH | Data Analytics & AI Intern - Monitoring & Evaluation | https://path.wd1.myworkdayjobs.com/en-US/external/job/India-Remote-New-Delhi/Data-Analytics---AI-Intern--Monitoring---Evaluation-_JR3017
+2026-12-17 | B | American Express | Analyst-Data Science | https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017556
+2026-12-17 | B | Iron Mountain | Associate Software Engineer | https://ironmountain.wd5.myworkdayjobs.com/en-US/iron-mountain-jobs/job/IND--Bangalore--Level-10-CITRINE-Block-WTC-4-Bagmane-World-Technology-Center/Associate-Software-Engineer_J0110397
+2026-12-19 | A | Xperteez Technology | Junior Machine Learning Engineer - Remote (contract) | https://app.dover.io/apply/job/72283c16-039d-4643-b272-16041d4b57b2/
+2026-12-19 | B | Duck Creek Technologies | Associate Software Engineer (REQID55234) | https://duckcreek.wd1.myworkdayjobs.com/en-US/duckcreekcareers/job/Bengaluru-India/Associate-Software-Engineer_REQID55234-1
+2026-12-19 | B | Canonical | Graduate Software Engineer - Open Source and Linux | https://job-boards.greenhouse.io/canonical/jobs/8456286
+2026-12-19 | B | American Express | AI Engineer I | https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017692
+2026-12-19 | B | Accenture | AI/ML Computational Science Analyst | https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Bengaluru-BDC9A/AI-ML-Computational-Science-Analyst_AIOC-S01679550-1
