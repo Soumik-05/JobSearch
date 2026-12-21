@@ -12,3 +12,8 @@ Roles already shown in a daily shortlist. One per line: date | type | company | 
 2026-12-19 | B | Canonical | Graduate Software Engineer - Open Source and Linux | https://job-boards.greenhouse.io/canonical/jobs/8456286
 2026-12-19 | B | American Express | AI Engineer I | https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017692
 2026-12-19 | B | Accenture | AI/ML Computational Science Analyst | https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Bengaluru-BDC9A/AI-ML-Computational-Science-Analyst_AIOC-S01679550-1
+2026-12-21 | B | Dun & Bradstreet | Associate AI Software Engineer (R-20368) | https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349
+2026-12-21 | B | Bristol Myers Squibb | Associate Software Engineer (R1609148) | https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/Associate-Software-Engineer_R1609148
+2026-12-21 | B | Zebra Technologies | Data Engineer 1 (JR103928) | https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/Data-engineer-1_JR103928
+2026-12-21 | B | Palantir | Forward Deployed Software Engineer - New Grad - Commercial (Warsaw) | https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d
+2026-12-21 | B | Amazon | Software Development Engineer - ROBOTICS - Early Career - 2027 (Toronto) | https://www.amazon.jobs/jobs/10633466/apply
