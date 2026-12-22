@@ -17,3 +17,8 @@ Roles already shown in a daily shortlist. One per line: date | type | company | 
 2026-12-21 | B | Zebra Technologies | Data Engineer 1 (JR103928) | https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/Data-engineer-1_JR103928
 2026-12-21 | B | Palantir | Forward Deployed Software Engineer - New Grad - Commercial (Warsaw) | https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d
 2026-12-21 | B | Amazon | Software Development Engineer - ROBOTICS - Early Career - 2027 (Toronto) | https://www.amazon.jobs/jobs/10633466/apply
+2026-12-22 | A | EarnIn | Gen AI Contractor (student) | https://job-boards.greenhouse.io/earnin/jobs/8457667
+2026-12-22 | A | Xoriant | AI/ML Intern | https://notesgallery.in/xoriant-ai-ml-internship-2027/
+2026-12-22 | A | CME Group | Quant Risk Development Intern (35160) | https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Bangalore---Bagmane-Tridib/Quant-Risk-Development-Intern_35160
+2026-12-22 | B | Stripe | Software Engineer, New Grad (Bengaluru, 8130876) | https://freshershunt.in/stripe-off-campus-drive-2027/
+2026-12-22 | B | Konecranes | Trainee, AI & PLM Development (Pune) | https://zapply.jobs/jobs/fd81f290-0240-4433-b9c3-954df6c72eb8/
