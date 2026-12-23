@@ -22,3 +22,8 @@ Roles already shown in a daily shortlist. One per line: date | type | company | 
 2026-12-22 | A | CME Group | Quant Risk Development Intern (35160) | https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Bangalore---Bagmane-Tridib/Quant-Risk-Development-Intern_35160
 2026-12-22 | B | Stripe | Software Engineer, New Grad (Bengaluru, 8130876) | https://freshershunt.in/stripe-off-campus-drive-2027/
 2026-12-22 | B | Konecranes | Trainee, AI & PLM Development (Pune) | https://zapply.jobs/jobs/fd81f290-0240-4433-b9c3-954df6c72eb8/
+2026-12-23 | A | Interview Kickstart | Intern - Agentic AI | https://jobs.ashbyhq.com/interview-kickstart/129ad76d-c5fd-4190-a5d9-688cafbe1916/
+2026-12-23 | A | PayPal | Machine Learning, AI Intern (R0139940) | https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940
+2026-12-23 | A | LSEG | AI/ML Intern (R0123245) | https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/AI-ML-Intern_R0123245
+2026-12-23 | A | Kovaan | Software Engineering Intern (AI & Full-Stack) | https://freshershunt.in/kovaan-internship-2027/
+2026-12-23 | B | Arista Networks | Software Engineer Graduate 2026/2027 (Dublin) | https://jobs.smartrecruiters.com/AristaNetworks/744000168502639-software-engineer-graduate-2026-2027?oga=true
