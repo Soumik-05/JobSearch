@@ -27,3 +27,8 @@ Roles already shown in a daily shortlist. One per line: date | type | company | 
 2026-12-23 | A | LSEG | AI/ML Intern (R0123245) | https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/AI-ML-Intern_R0123245
 2026-12-23 | A | Kovaan | Software Engineering Intern (AI & Full-Stack) | https://freshershunt.in/kovaan-internship-2027/
 2026-12-23 | B | Arista Networks | Software Engineer Graduate 2026/2027 (Dublin) | https://jobs.smartrecruiters.com/AristaNetworks/744000168502639-software-engineer-graduate-2026-2027?oga=true
+2026-12-24 | A | HypeOn AI | AI Engineer Intern (India) | https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india
+2026-12-24 | A | Thommidhi | AI Engineer Intern | https://thommidhi.com/careers/ai-engineer-intern
+2026-12-24 | A | Domyn | AI Engineering and Research Intern | https://jobs.deel.com/domyn-spa/job-details/6c9a29a9-46f5-4aa3-ba62-7b51a14fae2e/overview
+2026-12-24 | A | Honeywell | Intern Bachelors AI (164588) | https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588
+2026-12-24 | B | Rezifi | Fresher AI Developer | https://rezifi.com/careers/fresher-ai-engineer
