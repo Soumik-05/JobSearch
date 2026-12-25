@@ -32,3 +32,8 @@ Roles already shown in a daily shortlist. One per line: date | type | company | 
 2026-12-24 | A | Domyn | AI Engineering and Research Intern | https://jobs.deel.com/domyn-spa/job-details/6c9a29a9-46f5-4aa3-ba62-7b51a14fae2e/overview
 2026-12-24 | A | Honeywell | Intern Bachelors AI (164588) | https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588
 2026-12-24 | B | Rezifi | Fresher AI Developer | https://rezifi.com/careers/fresher-ai-engineer
+2026-12-25 | A | Ziva Health | AI/ML Engineering Intern | https://hiredoor.in/jobs/ai-ml-engineering-intern-c88026
+2026-12-25 | A | Karvo | AI Engineering Intern (+PPO) | https://www.carrerlift.in/jobs/karvo-ai-engineering-intern-ppo-remote-14ee41c2
+2026-12-25 | A | Valura.ai | AI Engineering Intern (Python) | https://careers.valura.ai/836918cc-4b0f-4207-b364-e277600fd43f
+2026-12-25 | B | Clearwater Analytics | Associate Software Development Engineer - September 2027 Start (R12353, London) | https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---London/Associate-Software-Development-Engineer_R12353
+2026-12-25 | B | Cognitiv | Software Engineer, ML Infrastructure (New Grad 2027) | https://job-boards.greenhouse.io/cognitiv/jobs/4567394009
