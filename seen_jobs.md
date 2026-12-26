@@ -37,3 +37,8 @@ Roles already shown in a daily shortlist. One per line: date | type | company | 
 2026-12-25 | A | Valura.ai | AI Engineering Intern (Python) | https://careers.valura.ai/836918cc-4b0f-4207-b364-e277600fd43f
 2026-12-25 | B | Clearwater Analytics | Associate Software Development Engineer - September 2027 Start (R12353, London) | https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---London/Associate-Software-Development-Engineer_R12353
 2026-12-25 | B | Cognitiv | Software Engineer, ML Infrastructure (New Grad 2027) | https://job-boards.greenhouse.io/cognitiv/jobs/4567394009
+2026-12-26 | A | Harmony | ML Engineering Intern | https://hiddenjobmarket.live/jobs/harmony-olkb3
+2026-12-26 | A | Stylumia | AI Engineering Intern | https://app.dover.io/apply/job/d1fcbb0d-5b2b-44c0-bc44-aa3503e57a2c/
+2026-12-26 | A | iion | AI Engineering Intern (Agentic Workflows) | https://hiddenjobmarket.live/jobs/ai-engineering-intern-iion-g00hj
+2026-12-26 | B | Bank of America | Software Engineer (Class of 2027) | https://myinternships.in/job/bank-of-america-software-engineer-class-of-2027-mumbai-d4541370
+2026-12-26 | B | Frontier Economics | Junior Applied AI Engineer (JR10264) | https://frontiereconomics.wd3.myworkdayjobs.com/en-US/frontier_economics_careers/job/London/Junior-Applied-AI-Engineer_JR10264
